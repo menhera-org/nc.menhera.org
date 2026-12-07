@@ -13,6 +13,11 @@
 
 ---
 
+- **Our services**
+  - [Menhera® Tor Operations](https://tor.menhera.org/)
+
+---
+
 - **External Links**
   - [PeeringDB](https://www.peeringdb.com/net/34545)
   - [BGP.tools](https://bgp.tools/as/63806)

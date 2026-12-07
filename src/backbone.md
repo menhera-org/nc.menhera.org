@@ -2,12 +2,15 @@
 title: AS63806 Menhera® Network Backbone
 description: About AS63806 Menhera® Network Backbone, operated by the Human-life Information Platforms Institute (Menhera).
 lang: en
+csp: default-src 'none'; style-src 'self' https://fonts.googleapis.com; script-src 'self'; worker-src 'self'; manifest-src 'self'; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://looking-glass.nc.menhera.org; base-uri 'none';
 ---
 
 * [Top](/)
 * [BGP Looking Glass](https://looking-glass.nc.menhera.org/)
 
-![Backbone](/assets/img/backbone-map.png)
+## Weathermap
+
+![Weathermap](https://looking-glass.nc.menhera.org/weathermap/backbone.svg)
 
 ## Facilities
 

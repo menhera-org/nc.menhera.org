@@ -2,12 +2,15 @@
 title: AS63806 Menhera® ネットワークバックボーン
 description: 一般社団法人生活情報基盤研究機構 (Menhera) によって運用されている、AS63806 Menhera®バックボーンについて。
 lang: ja
+csp: default-src 'none'; style-src 'self' https://fonts.googleapis.com; script-src 'self'; worker-src 'self'; manifest-src 'self'; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://looking-glass.nc.menhera.org; base-uri 'none';
 ---
 
 * [トップ](/ja/)
 * [BGP Looking Glass](https://looking-glass.nc.menhera.org/)
 
-![Backbone](/assets/img/backbone-map.png)
+## Weathermap
+
+![Weathermap](https://looking-glass.nc.menhera.org/weathermap/backbone.svg)
 
 ## 設備
 
