@@ -25,9 +25,3 @@ We operate a small datacenter facility around Otemachi, Tokyo, JP. This is an in
 ### Small PoPs
 
 We also operate several small PoPs across Eastern Japan.
-
-## Weathermap
-
-### Backbone
-
-[Backbone Weathermap](https://librenms.menhera.org/pub/weathermap/backbone.svg)

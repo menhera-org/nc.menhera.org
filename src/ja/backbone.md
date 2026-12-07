@@ -25,9 +25,3 @@ csp: default-src 'none'; style-src 'self' https://fonts.googleapis.com; script-s
 ### 小さい PoP たち
 
 私たちはまた、東日本のあちこちに小さなPoPを持ちます。
-
-## Weathermap
-
-### バックボーン
-
-[Backbone Weathermap](https://librenms.menhera.org/pub/weathermap/backbone.svg)
