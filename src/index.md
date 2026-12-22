@@ -9,8 +9,8 @@ csp: default-src 'none'; style-src 'self' https://fonts.googleapis.com; script-s
 | [Japanese (日本語)](/ja/)
 
 `menhera.ad.jp` is the domain for Network Operations of Menhera® (Human-life Information Platforms Institute). Menhera® is an 'IP Address Management Agent' (LIR) at JPNIC. We are
-actively preparing for a Reported Telecommunication Carrier
-(届出電気通信事業者) status in Japan.
+also a Reported Telecommunication Carrier
+(届出電気通信事業者) in Japan (No. A-08-24929).
 
 Physical network facilities are currently located primarily in Japan, while participation and services are open globally.
 

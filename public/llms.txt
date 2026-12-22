@@ -14,7 +14,7 @@ Key facts:
 - **Facilities**: Tsuchiura, Ibaraki (`m-ibr1`, private datacenter co-located with Menhera® HQ), Otemachi, Tokyo (`m-tyo3`, interconnection point), plus small PoPs across Eastern Japan.
 - **DNS domains controlled** (non-exhaustive): `menhera.org.` (projects, branding), `menhera.com.` (Google Workspace, branding), `menhera.ad.jp.` (LIR portal, Google Workspace), `menhera.or.jp.` (Japanese corporate site), `menhera.jp.` (short .JP redirect), `mdns.jp.` (MDNS.JP authoritative DNS), `mnhr.org.` (URL shortener). Authoritative servers are normally under `mdns.jp`.
 - **IEEE MAC block**: `60:a4:34:4x:xx:xx` (`60:a4:34:40:00:00`–`60:a4:34:4f:ff:ff`), used on IXP ports and similar.
-- **Organization**: an IP Address Management Agent (LIR) under JPNIC since 2025-10, and preparing for Reported Telecommunications Carrier (届出電気通信事業者) status in Japan. Japan Corporate Number (JCN) 7050005013201; D-U-N-S® Number 739529630.
+- **Organization**: an IP Address Management Agent (LIR) under JPNIC since 2025-10, and a Reported Telecommunication Carrier (届出電気通信事業者) in Japan, No. A-08-24929. Japan Corporate Number (JCN) 7050005013201; D-U-N-S® Number 739529630.
 - **Contact**: operational contact is listed on PeeringDB (net 34545); no NOC address is published on this site.
 - **License**: site contents are CC-BY-4.0 unless otherwise stated, excluding trademarks. Menhera® is a registered trademark.
 

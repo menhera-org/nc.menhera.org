@@ -9,4 +9,6 @@ JCN: [7050005013201](https://www.houjin-bangou.nta.go.jp/en/henkorireki-johoto.h
 
 We are an LIR under [JPNIC](https://www.nic.ad.jp/ja/ip/member/cidr-block-list.txt).
 
+Reported Telecommunication Carrier in Japan (届出電気通信事業者): No. A-08-24929
+
 D-U-N-S® Number: 739529630
